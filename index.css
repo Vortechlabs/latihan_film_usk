@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient( 45deg, rgb(119, 167, 179), transparent, transparent);
+    margin: 0;
+    padding: 20px 200px;
+    min-height: 100dvh;
+}
+header h1 {
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+header p {
+    font-size: 14px;
+    color: #555;
+}
+nav {
+    display: flex;
+    gap: 8px;
+    margin: 16px 0;
+}
+nav button {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+section.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    min-width: 20rem;
+    padding-right: 4rem;
+}
+form div {
+    margin-bottom: 12px;
+}
+.form-auth-container{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+.form-auth-container img{
+    height: 30rem;
+}
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+input:active{
+    box-shadow: 2px 2px 0 black;
+}
+button {
+    border: none;
+}
+button:hover {
+    box-shadow: 2px 2px 0 black;
+}
+.btn-primary {
+    background: #2563eb;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-secondary {
+    background: #e5e7eb;
+    color: #333;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.film-list{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 1rem;
+}
+.film-card {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    border-radius: 1rem;
+}
+.film-card div{
+    padding: 1rem;
+    background: white;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+
+}
+.film-card div  h3 {
+    margin: 0;
+}
+.poster-image{
+    height: 20rem;
+    width: 100%;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+.rating{
+    color: rgb(255, 174, 0);
+}

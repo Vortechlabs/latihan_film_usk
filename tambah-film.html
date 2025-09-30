@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Film</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <section class="card hidden">
+      <h2>Form Tambah Film</h2>
+      <form>
+        <div>
+          <label for="judul">Judul</label>
+          <input type="text" name="judul" required placeholder="Judul film">
+        </div>
+        <div>
+          <label for="genre">Genre</label>
+          <select name="genre" id="genre">
+            <option value="">Pilih Genre</option>
+            <option value="romansa">Romansa</option>
+            <option value="horor">Horor</option>
+            <option value="komedi">Komedi</option>
+            <option value="aksi">Aksi</option>
+          </select>
+        </div>
+        <div>
+          <label for="tahun">Tahun produksi</label>
+          <input type="number" name="tahun" min="1888" max="2100" required placeholder="2024">
+        </div>
+        <div>
+          <label for="sinopsis">Sinopsis</label>
+          <textarea name="sinopsis" rows="3" placeholder="Ringkasan"></textarea>
+        </div>
+        <div>
+          <label for="durasi">Durasi (menit)</label>
+          <input type="number" name="durasi" min="1" required placeholder="120">
+        </div>
+        <div>
+          <label>Cast (3 aktor)</label>
+          <input type="text" name="cast1" placeholder="Aktor 1">
+          <input type="text" name="cast2" placeholder="Aktor 2">
+          <input type="text" name="cast3" placeholder="Aktor 3">
+        </div>
+        <button class="btn-primary">Tambah Film</button>
+      </form>
+    </section>
+</body>
+</html>
